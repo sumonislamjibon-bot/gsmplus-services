@@ -1,0 +1,12 @@
+
+{
+  "name": "gsmplus-services",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node --check worker.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
