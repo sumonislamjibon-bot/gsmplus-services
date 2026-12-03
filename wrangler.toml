@@ -6,6 +6,6 @@ compatibility_date = "2026-12-03"
 workers_dev = true
 
 [[d1_databases]]
-binding = "DB"
+binding = "db"
 database_name = "GSMPLUS BD"
 database_id = "bc475cdc-7418-42ac-a13e-9659d311de1e"
